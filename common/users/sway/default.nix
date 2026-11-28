@@ -245,7 +245,7 @@
 
           ''for_window [class="battle.net.exe"] floating enable''
           ''for_window [class="galaxyclient.exe"] floating enable''
-          ''for_window [class="[Ww]o[Ww].*exe"] fullscreen enable''
+          ''for_window [class="[Ww]o[Ww].*exe"] fullscreen enable, floating disable''
           ''for_window [class="Xephyr"] fullscreen enable''
           ''for_window [floating title="" class="explorer.exe"] move position 100 ppt 24 px, move left 196 px, move window workspace 4''
 

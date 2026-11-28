@@ -170,6 +170,11 @@ runner = "wine"
 exe = "~/Games/heroes-of-might-and-magic-3-complete/drive_c/GOG Games/HoMM 3 Complete/Heroes3.exe"
 res = "800x600"
 
+[hexen-ii]
+prefix = "~/Games/hexen-ii"
+runner = "wine"
+exe = "~/Games/hexen-ii/drive_c/GOG Games/HeXen II/glh2.exe"
+
 [hollow-knight]
 exe = "~/Games/Hollow Knight/start.sh"
 
@@ -288,7 +293,7 @@ env = { WINEDLLOVERRIDES="ddraw.dll=b,n" }
 prefix = "~/Games/starcraft"
 # wine = "9.20"
 runner = "wine"
-exe = "~/Games/starcraft/drive_c/Program Files (x86)/Starcraft/StarCraft.exe"
+exe = "~/Games/starcraft/drive_c/Program Files (x86)/StarCraft/StarCraft.exe"
 res = "640x480"
 mouse_speed = "-0.5"
 winetricks = [
