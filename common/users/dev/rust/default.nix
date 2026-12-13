@@ -15,9 +15,10 @@
       # rustup
       wild
 
-      gnumake
-      # openssl
-      perl
+      # gnumake
+      openssl
+      # perl
+      pkg-config
     ];
 
     files.".cargo/config.toml".text = ''

@@ -111,9 +111,8 @@
               rustc
               rustfmt
 
-              # openssl
-              gnumake
-              perl
+              openssl
+              pkg-config
             ];
           };
         sh =

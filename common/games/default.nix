@@ -27,7 +27,7 @@
       beetle-vb # virtualboy
       bluemsx # msx2, colecovision
       desmume # nds
-      fbneo # arcade (often breaks)
+      # fbneo # arcade (often breaks)
       # fceumm # nes
       freeintv # intellivision
       gambatte # game boy / gbc

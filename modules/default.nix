@@ -56,9 +56,9 @@ in
                 done
               }
               link_file "${user.home}" "${dest}"
-              gcrootpath="/nix/var/nix/gcroots/user-files/${user.name}"
+              gcrootpath="/nix/var/nix/gcroots/per-user/${user.name}"
               link_file "$gcrootpath" "${dest}"
-              chown ${user.name}:${user.group} "$gcrootpath"
+              chown ${user.name} "$gcrootpath"
               chmod 700 "$gcrootpath"
             '')
             user.files)

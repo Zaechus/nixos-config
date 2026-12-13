@@ -12,6 +12,9 @@ $env.config = {
     emacs: line
     helix_insert: block
   }
+  status_line: {
+    enable: false
+  }
 }
 
 # Run nixpkgs binary without installing
