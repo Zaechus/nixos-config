@@ -37,6 +37,7 @@
   nixpkgs.config.allowUnfree = true;
   environment.systemPackages = with pkgs; [
     bottom
+    e2fsprogs
     fd
     file
     ouch

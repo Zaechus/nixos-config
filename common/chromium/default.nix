@@ -14,6 +14,7 @@
       "EnableMediaRouter" = false;
       "PasswordManagerEnabled" = false;
       "PromotionsEnabled" = false;
+      "PromptForDownloadLocation" = false;
       "ShowHomeButton" = false;
       "SyncDisabled" = true;
 
